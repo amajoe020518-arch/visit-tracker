@@ -1,0 +1,10 @@
+{
+    "name": "Visit Tracker",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspaces/${localworkspaceFolderBasename}",
+    "postCreateCommand": "pip install redis pytest",
+    "customizations": {
+        "vscode": {"extensions": ["ms-python.python"]}
+    }
+}
