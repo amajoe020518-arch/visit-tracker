@@ -1,7 +1,7 @@
 import redis
 
 def get_client():
-    return redis.Redis(host="redis", port=6379, decode_reponses=True)
+    return redis.Redis(host="redis", port=6379, decode_responses=True)
 
 def record_visit(client, page):
     return client.hincrby("visits", page, 1)
